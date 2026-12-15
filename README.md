@@ -27,9 +27,11 @@ template and rebranded.
    `ReferenceCode` (`Devani001` is a placeholder), deploy Devani's own
    `partner_private.pem` (see `HOSTINGER.md`). **Do not reuse** another
    shop's merchant IDs or private key.
-3. **Product photos:** `assets/products/*.svg` are generated placeholders
-   (`node scripts/generate-jewellery-images.js`). Replace with real JPG
-   photos and update extensions in `js/products.js` if needed.
+3. **Product photos:** real jewellery photos are downloaded from Pexels
+   (free licence) into `assets/products/*.jpg`, `assets/categories/*.jpg`,
+   `assets/hero.jpg` via `node scripts/download-jewellery-photos.js`.
+   They are stand-ins — replace with Devani's own product photography
+   (same filenames) before launch.
 4. **Website SSL for gateway:** `node scripts/export-ssl-cert.js
    devanimultitrading.com` (after DNS/SSL is live on Hostinger).
 5. **Portal:** register callback/return URLs with PayMate; whitelist

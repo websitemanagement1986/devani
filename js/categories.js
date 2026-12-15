@@ -1,11 +1,13 @@
 function renderProductCard(product) {
   const discount = getDiscount(product);
   const priceHtml = product.priceOnRequest || product.price === null
-    ? '<span class="price-label">Starting Price:</span><span class="price por">Price on Request</span>'
-    : `<span class="price-label">Starting at:</span>
-       <span class="price">₹${product.price.toLocaleString('en-IN')}<small>${product.period || ''}</small></span>
+    ? '<span class="price por">Price on Request</span>'
+    : `<span class="price">₹${product.price.toLocaleString('en-IN')}<small>${product.period || ''}</small></span>
        ${product.originalPrice ? `<span class="price-old">₹${product.originalPrice.toLocaleString('en-IN')}</span>` : ''}
        ${discount ? `<span class="badge-save">${discount}</span>` : ''}`;
+  const salePct = product.originalPrice && product.price
+    ? Math.round(((product.originalPrice - product.price) / product.originalPrice) * 100)
+    : 0;
 
   const buyBtn = product.priceOnRequest || product.price === null
     ? `<a href="contact.html" class="btn btn-outline btn-sm">Get Quote</a>`
@@ -13,7 +15,7 @@ function renderProductCard(product) {
 
   const img = getProductImage(product);
   const icon = getCategory(product.category)?.icon || '📦';
-  const thumb = `<div class="product-thumb"><img src="${img}" alt="${product.name}" loading="lazy" width="400" height="300" onerror="this.onerror=null;this.parentElement.innerHTML='<span class=\\'product-thumb-fallback\\'>${icon}</span>'"></div>`;
+  const thumb = `<div class="product-thumb"><img src="${img}" alt="${product.name}" loading="lazy" width="600" height="750" onerror="this.onerror=null;this.parentElement.innerHTML='<span class=\\'product-thumb-fallback\\'>${icon}</span>'">${salePct > 0 ? `<span class="sale-badge">-${salePct}%</span>` : ''}</div>`;
 
   return `
     <article class="product-card">
@@ -34,21 +36,17 @@ function renderProductCard(product) {
 function renderCategoryCard(cat) {
   const count = getProductCount(cat.slug);
   const title = cat.shortName || cat.name;
-  const bg = cat.color || '#4a6478';
-  const img = cat.image || 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500&h=420&fit=crop&q=80';
+  const img = cat.image || 'assets/categories/necklaces.jpg';
+  const prices = getProductsByCategory(cat.slug).map((p) => p.price).filter(Boolean);
+  const from = prices.length ? Math.min(...prices) : null;
   return `
-    <a href="category.html?cat=${cat.slug}" class="category-card-v2" style="--cat-color: ${bg}">
-      <div class="cat-card-banner">
+    <a href="category.html?cat=${cat.slug}" class="cat-card">
+      <img src="${img}" alt="${cat.name} jewellery at Devani" loading="lazy" width="600" height="750">
+      <span class="cat-card-shade"></span>
+      <span class="cat-card-text">
         <span class="cat-title-main">${title}</span>
-        <span class="cat-title-sub">Collection</span>
-      </div>
-      <div class="cat-card-photo">
-        <img src="${img}" alt="${cat.name}" loading="lazy" width="220" height="200">
-      </div>
-      <div class="cat-card-hover">
-        <p class="cat-hover-tagline">${cat.tagline}</p>
-        <span class="cat-hover-link">${count} products →</span>
-      </div>
+        <span class="cat-title-sub">${from ? `From ₹${from.toLocaleString('en-IN')}` : 'Shop now'} · ${count} pieces</span>
+      </span>
     </a>`;
 }
 

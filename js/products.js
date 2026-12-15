@@ -12,12 +12,12 @@ const DEVANI = {
 };
 
 const CATEGORIES = [
-  { slug: 'necklaces', name: 'Necklaces', shortName: 'Necklaces', icon: '📿', color: '#b76e79', image: 'assets/categories/necklaces.svg', tagline: 'Layered, pendant & temple necklaces', description: 'Gold-plated, rose-gold and pearl necklaces for festive and everyday wear.', gradient: 'linear-gradient(135deg, #b76e79 0%, #d4af37 100%)', accent: '#b76e79' },
-  { slug: 'earrings', name: 'Earrings', shortName: 'Earrings', icon: '✨', color: '#c9a24b', image: 'assets/categories/earrings.svg', tagline: 'Jhumkas, drops & studs', description: 'Traditional jhumkas, pearl drops and sparkling studs to complete every outfit.', gradient: 'linear-gradient(135deg, #c9a24b 0%, #f0d48a 100%)', accent: '#c9a24b' },
-  { slug: 'bracelets', name: 'Bracelets & Bangles', shortName: 'Bracelets', icon: '🔗', color: '#8e5a6b', image: 'assets/categories/bracelets.svg', tagline: 'Bangle sets, kadas & bracelets', description: 'Elegant bangle sets, kadas and bracelets in gold and rose-gold finishes.', gradient: 'linear-gradient(135deg, #8e5a6b 0%, #b76e79 100%)', accent: '#8e5a6b' },
-  { slug: 'rings', name: 'Rings', shortName: 'Rings', icon: '💍', color: '#a4133c', image: 'assets/categories/rings.svg', tagline: 'Solitaires, bands & temple rings', description: 'Anti-tarnish rings and solitaire-style pieces for daily and festive styling.', gradient: 'linear-gradient(135deg, #a4133c 0%, #d6336c 100%)', accent: '#a4133c' },
-  { slug: 'sets', name: 'Jewellery Sets', shortName: 'Sets', icon: '👑', color: '#7c3aed', image: 'assets/categories/sets.svg', tagline: 'Complete bridal & festive sets', description: 'Matching necklace-and-earring sets for weddings, festivals and celebrations.', gradient: 'linear-gradient(135deg, #7c3aed 0%, #b76e79 100%)', accent: '#7c3aed' },
-  { slug: 'mangalsutra', name: 'Mangalsutra', shortName: 'Mangalsutra', icon: '🌸', color: '#9d4e00', image: 'assets/categories/mangalsutra.svg', tagline: 'Traditional & daily-wear designs', description: 'Gold-plated traditional and modern mangalsutras for everyday wear.', gradient: 'linear-gradient(135deg, #9d4e00 0%, #d4af37 100%)', accent: '#9d4e00' },
+  { slug: 'necklaces', name: 'Necklaces', shortName: 'Necklaces', icon: '📿', color: '#b76e79', image: 'assets/categories/necklaces.jpg', tagline: 'Layered, pendant & temple necklaces', description: 'Gold-plated, rose-gold and pearl necklaces for festive and everyday wear.', gradient: 'linear-gradient(135deg, #b76e79 0%, #d4af37 100%)', accent: '#b76e79' },
+  { slug: 'earrings', name: 'Earrings', shortName: 'Earrings', icon: '✨', color: '#c9a24b', image: 'assets/categories/earrings.jpg', tagline: 'Jhumkas, drops & studs', description: 'Traditional jhumkas, pearl drops and sparkling studs to complete every outfit.', gradient: 'linear-gradient(135deg, #c9a24b 0%, #f0d48a 100%)', accent: '#c9a24b' },
+  { slug: 'bracelets', name: 'Bracelets & Bangles', shortName: 'Bracelets', icon: '🔗', color: '#8e5a6b', image: 'assets/categories/bracelets.jpg', tagline: 'Bangle sets, kadas & bracelets', description: 'Elegant bangle sets, kadas and bracelets in gold and rose-gold finishes.', gradient: 'linear-gradient(135deg, #8e5a6b 0%, #b76e79 100%)', accent: '#8e5a6b' },
+  { slug: 'rings', name: 'Rings', shortName: 'Rings', icon: '💍', color: '#a4133c', image: 'assets/categories/rings.jpg', tagline: 'Solitaires, bands & temple rings', description: 'Anti-tarnish rings and solitaire-style pieces for daily and festive styling.', gradient: 'linear-gradient(135deg, #a4133c 0%, #d6336c 100%)', accent: '#a4133c' },
+  { slug: 'sets', name: 'Jewellery Sets', shortName: 'Sets', icon: '👑', color: '#7c3aed', image: 'assets/categories/sets.jpg', tagline: 'Complete bridal & festive sets', description: 'Matching necklace-and-earring sets for weddings, festivals and celebrations.', gradient: 'linear-gradient(135deg, #7c3aed 0%, #b76e79 100%)', accent: '#7c3aed' },
+  { slug: 'mangalsutra', name: 'Mangalsutra', shortName: 'Mangalsutra', icon: '🌸', color: '#9d4e00', image: 'assets/categories/mangalsutra.jpg', tagline: 'Traditional & daily-wear designs', description: 'Gold-plated traditional and modern mangalsutras for everyday wear.', gradient: 'linear-gradient(135deg, #9d4e00 0%, #d4af37 100%)', accent: '#9d4e00' },
 ];
 
 const PRODUCTS = [
@@ -55,7 +55,7 @@ const PRODUCTS = [
 const PRODUCT_IMAGE_BASE = 'assets/products';
 
 const PRODUCT_IMAGES = Object.fromEntries(
-  PRODUCTS.map((p) => [p.id, `${PRODUCT_IMAGE_BASE}/${p.id}.svg`])
+  PRODUCTS.map((p) => [p.id, `${PRODUCT_IMAGE_BASE}/${p.id}.jpg`])
 );
 
 PRODUCTS.forEach((p) => {
@@ -64,7 +64,7 @@ PRODUCTS.forEach((p) => {
 
 function getProductImage(product) {
   if (!product) return '';
-  return product.image || PRODUCT_IMAGES[product.id] || `${PRODUCT_IMAGE_BASE}/${product.id}.svg`;
+  return product.image || PRODUCT_IMAGES[product.id] || `${PRODUCT_IMAGE_BASE}/${product.id}.jpg`;
 }
 
 function getCategory(slug) {
