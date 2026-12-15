@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shipping Policy | Devani</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="site-header"></div>
+  <section class="legal-page"><div class="container" id="legal-content"></div></section>
+  <div id="site-footer"></div>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    renderLegalPage('Shipping Policy', `
+      <p>Last updated: ${new Date().getFullYear()}</p>
+      <p>This Shipping Policy explains how <strong>Devani</strong> fulfils and delivers artificial jewellery orders placed on our website across India.</p>
+
+      <h2>1. Shipping Coverage &amp; Charges</h2>
+      <p>We ship to serviceable pin codes throughout India:</p>
+      <ul>
+        <li><strong>Free shipping</strong> on orders of <strong>₹999 and above</strong>.</li>
+        <li><strong>Standard delivery charge of ₹79</strong> applies to orders below ₹999.</li>
+        <li>Estimated delivery time is <strong>3–7 business days</strong> depending on your location.</li>
+      </ul>
+
+      <h2>2. Order Processing</h2>
+      <ul>
+        <li>Orders are typically dispatched within 1–2 business days after payment confirmation.</li>
+        <li>You will receive order confirmation and delivery updates by email.</li>
+      </ul>
+
+      <h2>3. Delivery Attempts</h2>
+      <p>Our courier partner will attempt delivery at the address provided during checkout. Please ensure your contact details and address are correct. Repeated failed deliveries may result in order cancellation as per our <a href="cancellation.html">Cancellation Policy</a>.</p>
+
+      <h2>4. Undeliverable Orders</h2>
+      <p>Orders may be held or cancelled if the address is incomplete, incorrect, or outside our service area. For prepaid orders, a refund will be initiated after verification.</p>
+
+      <h2>5. Contact</h2>
+      <p>For shipping queries, call <a href="tel:+910000000000">+91 00000 00000</a> or email <a href="mailto:support@devanimultitrading.com">support@devanimultitrading.com</a> with your order ID.</p>
+      <p>Devani Multitrading Pvt Ltd, India.</p>
+    `);
+  </script>
+</body>
+</html>

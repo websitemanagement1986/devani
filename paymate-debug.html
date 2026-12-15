@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PayMate Debug | Devani</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .debug-wrap { max-width: 960px; margin: 0 auto; }
+    .debug-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+    .debug-actions .btn { margin: 0; }
+    .debug-meta { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 12px; }
+    #debug-output {
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 16px;
+      border-radius: 8px;
+      font-family: ui-monospace, monospace;
+      font-size: 12px;
+      line-height: 1.45;
+      overflow: auto;
+      max-height: 70vh;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .debug-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 12px 0; }
+    .debug-row input { flex: 1; min-width: 200px; padding: 10px; border: 1px solid var(--border); border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <div id="site-header"></div>
+  <div class="page-header"><div class="container"><h1>PayMate Debug</h1><p>Full API responses (Treviqo-style)</p></div></div>
+  <section>
+    <div class="container debug-wrap">
+      <p class="debug-meta">Optional: add <code>?key=YOUR_PAYMATE_DEBUG_KEY</code> to this page URL if debug is protected.</p>
+      <div class="debug-actions">
+        <button type="button" class="btn btn-primary" id="btn-collect">Collect test (₹1 UPI)</button>
+        <button type="button" class="btn" id="btn-tls">TLS check</button>
+        <button type="button" class="btn" id="btn-ip">Outbound IP</button>
+        <button type="button" class="btn" id="btn-orders">Recent local orders</button>
+      </div>
+      <div class="debug-row">
+        <input type="text" id="order-id" placeholder="Order ID e.g. DVA231026113646122434571">
+        <button type="button" class="btn btn-primary" id="btn-status">Status inquiry</button>
+      </div>
+      <pre id="debug-output">Click a button to load JSON…</pre>
+    </div>
+  </section>
+  <div id="site-footer"></div>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/paymate-debug.js"></script>
+</body>
+</html>

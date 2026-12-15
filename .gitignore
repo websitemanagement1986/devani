@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.local
+hostinger-paymate.env
+hostinger.env
+.vercel
+*.log
+.DS_Store
+
+ssl-pg-partner/
+data/paymate-pending-orders.json
+# Generated website-SSL exports (scripts/export-ssl-cert.js)
+/ssl-certificate-public-key-*.txt
+/devanimultitrading.com.cer

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | Devani</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="site-header"></div>
+  <div class="page-header">
+    <div class="container"><h1>Checkout</h1><p>Guest checkout — no login required</p></div>
+  </div>
+  <section>
+    <div class="container checkout-grid">
+      <div class="checkout-form">
+        <h2>Your Details</h2>
+        <div id="checkout-errors"></div>
+        <div class="form-group">
+          <label for="name">Full Name *</label>
+          <input type="text" id="name" required placeholder="Enter your full name">
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" required placeholder="you@example.com">
+        </div>
+        <div class="form-group">
+          <label for="phone">Mobile Number *</label>
+          <input type="tel" id="phone" required placeholder="10-digit mobile number">
+        </div>
+        <div class="form-group">
+          <label for="address">Address *</label>
+          <textarea id="address" rows="2" required placeholder="House/Flat, Street, Landmark"></textarea>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="city">City *</label>
+            <input type="text" id="city" required placeholder="City">
+          </div>
+          <div class="form-group">
+            <label for="state">State *</label>
+            <input type="text" id="state" required placeholder="State" value="Uttar Pradesh">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="pincode">Pincode *</label>
+          <input type="text" id="pincode" required placeholder="6-digit pincode" maxlength="6">
+        </div>
+
+        <div id="upi-intent-panel" style="display:none;margin:16px 0;padding:16px;border:1px solid #fed7aa;border-radius:8px;background:#fff7ed;">
+          <h3 style="margin-top:0;">Complete payment in your UPI app</h3>
+          <p style="font-size:0.9rem;color:var(--text-muted);">If the app did not open, tap Open UPI App. Your cart stays saved until payment completes.</p>
+          <a id="upi-open-link" class="btn btn-primary" href="#">Open UPI App</a>
+          <a id="upi-status-link" class="btn" style="margin-left:8px;" href="#">I have paid — check status</a>
+        </div>
+
+        <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:16px;">
+          By placing this order, you agree to our <a href="terms.html">Terms &amp; Conditions</a>, <a href="shipping.html">Shipping Policy</a>, <a href="refund.html">Return &amp; Refund Policy</a> and <a href="privacy.html">Privacy Policy</a>.
+        </p>
+        <button id="pay-btn" class="btn btn-primary btn-lg" style="width:100%;">Pay Now</button>
+      </div>
+      <div id="checkout-summary" class="checkout-summary"></div>
+    </div>
+  </section>
+  <div id="site-footer"></div>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>
