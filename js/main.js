@@ -7,25 +7,25 @@ function renderHeader() {
   <header class="site-header">
     <div class="header-top">
       <div class="container header-top-inner">
-        <span>📞 <a href="tel:${DEVANI.phone}">${DEVANI.phoneDisplay}</a></span>
-        <span>✉️ <a href="mailto:${DEVANI.email}">${DEVANI.email}</a></span>
+        <span>FREE SHIPPING ON ORDERS OVER ₹999 &nbsp;·&nbsp; SECURE PAYMATE UPI CHECKOUT</span>
       </div>
     </div>
     <div class="container header-main">
-      <a href="index.html" class="logo">Dev<span>ani</span></a>
+      <a href="index.html" class="logo">DEVANI</a>
       <nav class="main-nav" id="main-nav">
         <div class="nav-dropdown">
-          <a href="categories.html" class="nav-link">Shop by Category ▾</a>
+          <a href="categories.html" class="nav-link">Shop All ▾</a>
           <div class="dropdown-menu">${catLinks}</div>
         </div>
-        <a href="categories.html" class="nav-link">New Arrivals</a>
-        <a href="contact.html" class="nav-link">Support</a>
+        <a href="category.html?cat=necklaces" class="nav-link">Necklaces</a>
+        <a href="category.html?cat=earrings" class="nav-link">Earrings</a>
+        <a href="category.html?cat=sets" class="nav-link">Sets</a>
         <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
       </nav>
       <div class="header-actions">
-        <a href="categories.html" class="btn-advice">Shop Now</a>
-        <a href="cart.html" class="cart-link">
-          🛒 <span class="cart-badge">0</span>
+        <a href="cart.html" class="cart-link" aria-label="Shopping Bag">
+          Bag (<span class="cart-badge">0</span>)
         </a>
         <button class="menu-toggle" id="menu-toggle" aria-label="Menu">☰</button>
       </div>
@@ -42,8 +42,8 @@ function renderFooter() {
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-col">
-        <a href="index.html" class="logo footer-logo">Dev<span>ani</span></a>
-        <p>Artificial jewellery that completes every outfit — necklaces, earrings, sets and mangalsutras with secure UPI checkout.</p>
+        <a href="index.html" class="logo footer-logo">DEVANI</a>
+        <p>Artificial jewellery crafted for everyday elegance and festive occasions. Secure UPI checkout via PayMate.</p>
         <p class="footer-contact">
           <strong>Address:</strong><br>${DEVANI.address}<br><br>
           <strong>Phone:</strong> <a href="tel:${DEVANI.phone}">${DEVANI.phoneDisplay}</a><br>
@@ -51,7 +51,7 @@ function renderFooter() {
         </p>
       </div>
       <div class="footer-col">
-        <h4>Popular Categories</h4>
+        <h4>Collections</h4>
         <ul>${catLinks}</ul>
       </div>
       <div class="footer-col">
@@ -59,23 +59,23 @@ function renderFooter() {
         <ul>
           <li><a href="about.html">About Us</a></li>
           <li><a href="contact.html">Contact Us</a></li>
-          <li><a href="categories.html">Shop Jewellery</a></li>
+          <li><a href="categories.html">Shop All</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Legal</h4>
+        <h4>Policies</h4>
         <ul>
-          <li><a href="terms.html">Terms & Conditions</a></li>
+          <li><a href="terms.html">Terms &amp; Conditions</a></li>
           <li><a href="privacy.html">Privacy Policy</a></li>
           <li><a href="shipping.html">Shipping Policy</a></li>
-          <li><a href="refund.html">Return & Refund Policy</a></li>
+          <li><a href="refund.html">Return &amp; Refund Policy</a></li>
           <li><a href="cancellation.html">Cancellation Policy</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
       <div class="container">
-        <p>© ${new Date().getFullYear()} Devani. All rights reserved. | Secure UPI payments via PayMate</p>
+        <p>© ${new Date().getFullYear()} Devani Multitrading Pvt Ltd. All rights reserved. | Secure UPI payments via PayMate</p>
       </div>
     </div>
   </footer>`;

@@ -6,77 +6,48 @@
   <title>Devani | Artificial Jewellery Online in India</title>
   <meta name="description" content="Shop artificial jewellery online in India — gold-plated necklaces, jhumka earrings, bangles, rings, jewellery sets and mangalsutras. Secure PayMate UPI checkout.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=2">
 </head>
 <body>
   <div id="site-header"></div>
 
   <section class="hero">
-    <img class="hero-bg" src="assets/hero.jpg" alt="Indian bride wearing traditional gold jewellery">
-    <div class="container">
-      <h1>Wear What Moves You<br>Style Your Life</h1>
-      <p>Artificial jewellery that empowers confidence — necklaces, earrings, sets &amp; more, with <strong style="color:var(--accent);">free shipping over ₹999</strong></p>
-      <form class="hero-search" onsubmit="event.preventDefault(); window.location.href='categories.html';">
-        <input type="search" placeholder="Search jewellery, e.g. Necklaces, Jhumkas, Mangalsutra...">
-        <button type="submit">Search</button>
-      </form>
-      <div class="hero-stats">
-        <div class="stat"><strong>500+</strong><span>Designs</span></div>
-        <div class="stat"><strong>50K+</strong><span>Happy Customers</span></div>
-        <div class="stat"><strong>4.8★</strong><span>Average Rating</span></div>
+    <img class="hero-bg" src="assets/hero.jpg?v=2" alt="Devani gold-plated jewellery collection">
+    <div class="container hero-inner">
+      <p class="hero-eyebrow">NEW SEASON COLLECTION</p>
+      <h1>Timeless Jewellery,<br>Everyday Elegance</h1>
+      <p class="hero-sub">Gold-plated necklaces, jhumkas, bangles &amp; bridal sets crafted for festive and everyday wear.</p>
+      <div class="hero-cta-group">
+        <a href="categories.html" class="btn-boutique">Shop Collection</a>
+        <a href="category.html?cat=sets" class="btn-boutique-outline">Bridal Sets</a>
       </div>
     </div>
   </section>
 
   <div class="trust-strip">
     <div class="container">
-      <span>✨ Gold-Plated &amp; Anti-Tarnish</span>
-      <span>🔒 Secure PayMate UPI Payments</span>
-      <span>🚚 Free Shipping over ₹999</span>
-      <span>↩️ Easy Returns</span>
+      <span>Gold-Plated &amp; Anti-Tarnish</span>
+      <span>Secure PayMate UPI Checkout</span>
+      <span>Free Shipping Over ₹999</span>
+      <span>Easy 7-Day Returns</span>
     </div>
   </div>
 
-  <section class="categories-section">
+  <section class="section-compact">
     <div class="container">
       <div class="section-header-row">
         <h2>Shop by Category</h2>
-        <a href="categories.html" class="view-all">View all categories →</a>
+        <a href="categories.html" class="view-all">View All</a>
       </div>
       <div id="home-categories" class="category-grid"></div>
     </div>
   </section>
 
-  <section style="background:var(--white);">
-    <div class="container">
-      <div class="cta-row">
-        <div class="cta-card">
-          <div class="cta-icon">👑</div>
-          <h3>Complete Your Look</h3>
-          <p>Matching necklace-and-earring sets for weddings, festivals and celebrations.</p>
-          <a href="category.html?cat=sets" class="btn btn-primary">Shop Sets</a>
-        </div>
-        <div class="cta-card">
-          <div class="cta-icon">✨</div>
-          <h3>Sparkle Every Day</h3>
-          <p>Anti-tarnish, skin-friendly pieces designed for daily and festive wear.</p>
-          <a href="categories.html" class="btn btn-primary">New Arrivals</a>
-        </div>
-        <div class="cta-card">
-          <div class="cta-icon">🔒</div>
-          <h3>Secure Payments</h3>
-          <p>Transparent pricing with secure UPI checkout via PayMate.</p>
-          <a href="categories.html" class="btn btn-primary">Shop Now</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section>
+  <section class="section-tinted">
     <div class="container">
       <div class="section-title">
-        <h2>Jewellery by Category</h2>
-        <p>Top products in each category</p>
+        <h2>Featured Collection</h2>
+        <p>Explore our most-loved pieces by category</p>
       </div>
       <div id="category-tabs"></div>
     </div>
@@ -85,57 +56,48 @@
   <section class="editorial-section">
     <div class="container editorial-split">
       <div class="editorial-img">
-        <img src="assets/editorial.jpg" alt="Indian bride in traditional attire with intricate jewellery" loading="lazy" width="1200" height="900">
+        <img src="assets/editorial.jpg?v=2" alt="Devani festive jewellery editorial" loading="lazy" width="1200" height="900">
       </div>
       <div class="editorial-text">
         <p class="eyebrow">The Festive Edit</p>
-        <h2>Tradition, draped in gold tones</h2>
-        <p>From temple-inspired necklaces to classic jhumkas and bridal sets — pieces made to move with you through weddings, festivals and celebrations.</p>
-        <a href="category.html?cat=sets" class="btn btn-primary">Shop Jewellery Sets</a>
+        <h2>Tradition, Draped in Gold</h2>
+        <p>From temple-inspired necklaces to classic jhumkas and bridal sets — pieces designed to elevate every wedding, festival and celebration.</p>
+        <a href="category.html?cat=sets" class="btn-boutique-dark">Explore Sets</a>
       </div>
     </div>
   </section>
 
-  <section class="budget-section" style="background:var(--white);">
+  <section class="section-tinted">
     <div class="container">
       <div class="section-header-row">
         <div>
           <h2>Everyday Gems — Under ₹799</h2>
-          <p style="color:var(--text-muted);margin-top:6px;">Earrings, rings &amp; necklaces starting ₹399</p>
+          <p class="section-sub">Earrings, rings &amp; necklaces starting at ₹399</p>
         </div>
-        <a href="categories.html" class="view-all">View all →</a>
+        <a href="categories.html" class="view-all">Shop All</a>
       </div>
       <div id="budget-grid" class="product-grid"></div>
     </div>
   </section>
 
-  <section class="deals-section">
-    <div class="container">
-      <div class="section-title orange">
-        <h2>Exclusive Deals only on Devani</h2>
-        <p>Limited-time offers on festive favourites</p>
-      </div>
-      <div id="deals-grid" class="product-grid"></div>
-    </div>
-  </section>
-
-  <section>
+  <section class="section-compact">
     <div class="container">
       <div class="section-title">
-        <h2>Top Trending Products</h2>
+        <h2>Top Trending</h2>
+        <p>Customer favourites across India</p>
       </div>
       <div id="trending-row"></div>
     </div>
   </section>
 
-  <section style="background:var(--white);">
+  <section class="section-tinted">
     <div class="container">
       <div class="section-title">
-        <h2>What Our Customers Say</h2>
+        <h2>Customer Reviews</h2>
       </div>
       <div class="testimonial-grid">
         <div class="testimonial-card">
-          <p>"The temple necklace set looked stunning with my saree. Quality is excellent for the price!"</p>
+          <p>"The temple necklace set looked stunning with my saree. Quality is excellent for the price."</p>
           <strong>Priya Sharma</strong><span>Verified Buyer</span>
         </div>
         <div class="testimonial-card">
@@ -147,14 +109,14 @@
           <strong>Ritu Gupta</strong><span>Verified Buyer</span>
         </div>
         <div class="testimonial-card">
-          <p>"Great sparkle from the American diamond set — got compliments all through the reception!"</p>
+          <p>"Great sparkle from the American diamond set — got compliments all through the reception."</p>
           <strong>Sneha Patel</strong><span>Verified Buyer</span>
         </div>
       </div>
     </div>
   </section>
 
-  <section>
+  <section class="section-compact">
     <div class="container">
       <div class="section-title">
         <h2>Frequently Asked Questions</h2>
@@ -176,26 +138,21 @@
           <button class="faq-question">What payment methods are accepted? <span>+</span></button>
           <div class="faq-answer"><p>We accept UPI (GPay, PhonePe, Paytm, and other UPI apps) through PayMate.</p></div>
         </div>
-        <div class="faq-item">
-          <button class="faq-question">Is Devani legit? <span>+</span></button>
-          <div class="faq-answer"><p>Devani Multitrading is an Indian artificial-jewellery store with secure payments, transparent pricing and pan-India delivery.</p></div>
-        </div>
       </div>
     </div>
   </section>
 
   <div id="site-footer"></div>
 
-  <script src="js/products.js"></script>
-  <script src="js/cart.js"></script>
-  <script src="js/categories.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/products.js?v=2"></script>
+  <script src="js/cart.js?v=2"></script>
+  <script src="js/categories.js?v=2"></script>
+  <script src="js/main.js?v=2"></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       renderCategoryGrid('home-categories');
       initCategoryTabs('category-tabs');
       initBudgetSection('budget-grid');
-      initDealsSection('deals-grid');
       initTrendingSection('trending-row');
     });
   </script>
