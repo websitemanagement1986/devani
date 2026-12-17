@@ -45,7 +45,7 @@ function renderFooter() {
         <a href="index.html" class="logo footer-logo">DEVANI</a>
         <p>Artificial jewellery crafted for everyday elegance and festive occasions. Secure UPI checkout via PayMate.</p>
         <p class="footer-contact">
-          <strong>Address:</strong><br>${DEVANI.address}<br><br>
+          <strong>Address:</strong><br>${DEVANI.addressHtml || DEVANI.address}<br><br>
           <strong>Phone:</strong> <a href="tel:${DEVANI.phone}">${DEVANI.phoneDisplay}</a><br>
           <strong>Email:</strong> <a href="mailto:${DEVANI.email}">${DEVANI.email}</a>
         </p>

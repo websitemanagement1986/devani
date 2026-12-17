@@ -1,14 +1,15 @@
-// TODO before launch: update phone/address with Devani Multitrading's real
-// registered-office details (also shown in footer/legal pages via DEVANI).
 const FREE_DELIVERY_THRESHOLD = 999;
 const DELIVERY_CHARGE = 79;
 
 const DEVANI = {
   name: 'Devani',
-  phone: '+910000000000',
-  phoneDisplay: '+91 00000 00000',
+  phone: '+918447676125',
+  phoneDisplay: '+91 84476 76125',
   email: 'support@devanimultitrading.com',
-  address: 'Devani Multitrading Pvt Ltd, India',
+  address:
+    'Devani Multitrading Pvt Ltd, Office No-616, 6th Floor, Slower, Commercial Belt, Alpha Greater Noida, Noida, Gautam Buddha Nagar, 201310, Uttar Pradesh',
+  addressHtml:
+    'Devani Multitrading Pvt Ltd<br>Office No-616, 6th Floor, Slower, Commercial Belt<br>Alpha Greater Noida, Noida, Gautam Buddha Nagar, 201310<br>Uttar Pradesh',
 };
 
 const CATEGORIES = [
