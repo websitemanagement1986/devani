@@ -13,7 +13,7 @@ function renderProductCard(product) {
     : `<button class="btn-card-add" onclick="handleAddToCart('${product.id}')">Add to Bag</button>`;
 
   const img = getProductImage(product);
-  const thumb = `<div class="product-thumb"><img src="${img}?v=2" alt="${product.name}" loading="lazy" width="500" height="500">${salePct > 0 ? `<span class="sale-badge">-${salePct}%</span>` : ''}</div>`;
+  const thumb = `<div class="product-thumb"><img src="${img}?v=3" alt="${product.name}" loading="lazy" width="500" height="500">${salePct > 0 ? `<span class="sale-badge">-${salePct}%</span>` : ''}</div>`;
 
   return `
     <article class="product-card">
@@ -34,7 +34,7 @@ function renderCategoryCard(cat) {
   return `
     <a href="category.html?cat=${cat.slug}" class="cat-card">
       <div class="cat-card-img-wrap">
-        <img src="${img}?v=2" alt="${cat.name}" loading="lazy" width="400" height="400">
+        <img src="${img}?v=3" alt="${cat.name}" loading="lazy" width="400" height="400">
       </div>
       <span class="cat-card-label">${title}</span>
     </a>`;
@@ -137,7 +137,7 @@ function initProductPage() {
     <nav class="breadcrumb"><a href="index.html">Home</a> › <a href="category.html?cat=${product.category}">${cat?.name || ''}</a> › ${product.name}</nav>
     <div class="product-detail-grid">
       <div class="product-detail-visual">
-        <img src="${img}?v=2" alt="${product.name}" class="product-detail-img">
+        <img src="${img}?v=3" alt="${product.name}" class="product-detail-img">
       </div>
       <div class="product-detail-info">
         <h1>${product.name}</h1>

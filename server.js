@@ -16,6 +16,16 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.use(express.json({ limit: '1mb' }));
+
+// HTML is injected by JS — avoid long-lived browser cache on page shells.
+app.use((req, res, next) => {
+  const p = req.path.toLowerCase();
+  if (p === '/' || p.endsWith('.html')) {
+    res.setHeader('Cache-Control', 'no-cache, must-revalidate');
+  }
+  next();
+});
+
 app.use(express.static(path.join(__dirname)));
 
 function apiRoute(handler) {
