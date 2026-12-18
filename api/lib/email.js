@@ -74,7 +74,7 @@ function buildOrderHtml({
          <strong>Email:</strong> ${customer.email}<br>
          <strong>Phone:</strong> ${customer.phone}<br>
          <strong>Address:</strong> ${customer.address}, ${customer.city}, ${customer.state} - ${customer.pincode}</p>
-      <p style="color:#64748b;font-size:12px;">Devani Multitrading Pvt Ltd | Office No-616, 6th Floor, Slower, Commercial Belt, Alpha Greater Noida, Noida, UP 201310 | +91 84476 76125</p>
+      <p style="color:#64748b;font-size:12px;">Devani Multitrading Pvt Ltd | Office No-616, 6th Floor, S L Tower, Commercial Belt, Alpha Greater Noida, Gautam Buddha Nagar, 201310, Uttar Pradesh | +91 84476 76125</p>
     </div>`;
 }
 

@@ -5,11 +5,11 @@ const DEVANI = {
   name: 'Devani',
   phone: '+918447676125',
   phoneDisplay: '+91 84476 76125',
-  email: 'support@devanimultitrading.com',
+  email: 'admin@devanimultitrading.com',
   address:
-    'Devani Multitrading Pvt Ltd, Office No-616, 6th Floor, Slower, Commercial Belt, Alpha Greater Noida, Noida, Gautam Buddha Nagar, 201310, Uttar Pradesh',
+    'Devani Multitrading Pvt Ltd, Office No-616, 6th Floor, S L Tower, Commercial Belt, Alpha Greater Noida, Gautam Buddha Nagar, 201310, Uttar Pradesh',
   addressHtml:
-    'Devani Multitrading Pvt Ltd<br>Office No-616, 6th Floor, Slower, Commercial Belt<br>Alpha Greater Noida, Noida, Gautam Buddha Nagar, 201310<br>Uttar Pradesh',
+    'Devani Multitrading Pvt Ltd<br>Office No-616, 6th Floor, S L Tower<br>Commercial Belt, Alpha Greater Noida<br>Gautam Buddha Nagar, 201310, Uttar Pradesh',
 };
 
 const CATEGORIES = [

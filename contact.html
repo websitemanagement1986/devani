@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact Us | Devani</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/styles.css?v=3">
+  <link rel="stylesheet" href="css/styles.css?v=4">
 </head>
 <body>
   <div id="site-header"></div>
@@ -36,17 +36,17 @@
       </div>
       <div class="contact-info">
         <h3>Get in Touch</h3>
-        <p><strong>📍 Address</strong><br>Devani Multitrading Pvt Ltd<br>Office No-616, 6th Floor, Slower, Commercial Belt<br>Alpha Greater Noida, Noida, Gautam Buddha Nagar, 201310<br>Uttar Pradesh</p>
+        <p><strong>📍 Address</strong><br>Devani Multitrading Pvt Ltd<br>Office No-616, 6th Floor, S L Tower<br>Commercial Belt, Alpha Greater Noida<br>Gautam Buddha Nagar, 201310, Uttar Pradesh</p>
         <p><strong>📞 Phone</strong><br><a href="tel:+918447676125">+91 84476 76125</a></p>
-        <p><strong>✉️ Email</strong><br><a href="mailto:support@devanimultitrading.com">support@devanimultitrading.com</a></p>
+        <p><strong>✉️ Email</strong><br><a href="mailto:admin@devanimultitrading.com">admin@devanimultitrading.com</a></p>
         <p><strong>🕐 Business Hours</strong><br>Mon – Sat: 10:00 AM – 7:00 PM IST</p>
       </div>
     </div>
   </section>
   <div id="site-footer"></div>
-  <script src="js/products.js?v=3"></script>
-  <script src="js/cart.js?v=3"></script>
-  <script src="js/main.js?v=3"></script>
+  <script src="js/products.js?v=4"></script>
+  <script src="js/cart.js?v=4"></script>
+  <script src="js/main.js?v=4"></script>
   <script>
     document.getElementById('contact-btn').addEventListener('click', async () => {
       const name = document.getElementById('cname').value.trim();
@@ -75,7 +75,7 @@
         document.getElementById('cphone').value = '';
         document.getElementById('cmessage').value = '';
       } catch (e) {
-        errEl.innerHTML = `<p style="color:#ef4444;">${e.message}. Contact us directly at <a href="tel:+918447676125">+91 84476 76125</a> or <a href="mailto:support@devanimultitrading.com">support@devanimultitrading.com</a>.</p>`;
+        errEl.innerHTML = `<p style="color:#ef4444;">${e.message}. Contact us directly at <a href="tel:+918447676125">+91 84476 76125</a> or <a href="mailto:admin@devanimultitrading.com">admin@devanimultitrading.com</a>.</p>`;
       }
       btn.disabled = false; btn.textContent = 'Send Message';
     });
